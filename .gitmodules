@@ -34,3 +34,15 @@
 [submodule "gupy-pipeline-stages"]
 	path = gupy-pipeline-stages
 	url = https://github.com/luascfl/gupy-pipeline-stages.git
+[submodule "google-tasks-copy-link"]
+	path = google-tasks-copy-link
+	url = https://github.com/luascfl/google-tasks-copy-link.git
+[submodule "saved-posts-manager-instagram"]
+	path = saved-posts-manager-instagram
+	url = https://github.com/luascfl/saved-posts-manager-instagram.git
+[submodule "ticket-radius-extender"]
+	path = ticket-radius-extender
+	url = https://github.com/luascfl/ticket-radius-extender.git
+[submodule "x-auto-scroll-and-like"]
+	path = x-auto-scroll-and-like
+	url = https://github.com/luascfl/x-auto-scroll-and-like.git
